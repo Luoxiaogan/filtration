@@ -28,5 +28,3 @@ The [database entry](https://ai-in-math-or.github.io/open-problems-in-or/problem
 ## Source record
 
 - [Open Problems in OR · W2922533999_p0](https://ai-in-math-or.github.io/open-problems-in-or/problem.html?id=W2922533999_p0) · [Mathematics of Operations Research](https://doi.org/10.1287/moor.2023.1371) · [Progress note 1](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W2922533999_p0/partial_progress/54.pdf)
-
-From [the Theory directory](../../), run `./run.sh --local problems/sos-auctions-without-separability` or `./run.sh --modal problems/sos-auctions-without-separability`. The image attempts to build the draft.

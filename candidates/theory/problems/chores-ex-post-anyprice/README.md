@@ -34,5 +34,3 @@ An [August 2026 partial-progress report](https://ai-in-math-or.github.io/open-pr
 ## Source record
 
 - [Open Problems in OR · W4383533279_p0](https://ai-in-math-or.github.io/open-problems-in-or/problem.html?id=W4383533279_p0) · [Economics and Computation (EC)](https://doi.org/10.1145/3580507.3597783) · [Progress note 1](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W4383533279_p0/partial_progress/2.pdf)
-
-From [the Theory directory](../../), run `./run.sh --local problems/chores-ex-post-anyprice` or `./run.sh --modal problems/chores-ex-post-anyprice`. The image attempts to build the draft.

@@ -36,5 +36,3 @@ The draft uses an invariant distribution at arrival epochs. The state lists each
 ## Source record
 
 - [Open Problems in OR · W4393423947_p0](https://ai-in-math-or.github.io/open-problems-in-or/problem.html?id=W4393423947_p0) · [Mathematics of Operations Research](https://doi.org/10.1287/moor.2022.0131) · [Progress note 1](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W4393423947_p0/partial_progress/116.pdf)
-
-From [the Theory directory](../../), run `./run.sh --local problems/service-work-covariance` or `./run.sh --modal problems/service-work-covariance`. The image attempts to build the draft.

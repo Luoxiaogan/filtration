@@ -44,5 +44,3 @@ A [June 2026 progress note](https://ai-in-math-or.github.io/open-problems-in-or/
 ## Source record
 
 - [Open Problems in OR · W4399151428_p0](https://ai-in-math-or.github.io/open-problems-in-or/problem.html?id=W4399151428_p0) · [Mathematics of Operations Research](https://doi.org/10.1287/moor.2024.0550) · [Progress note 1](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W4399151428_p0/partial_progress/1.pdf)
-
-From [the Theory directory](../../), run `./run.sh --local problems/smooth-lloyd-convergence` or `./run.sh --modal problems/smooth-lloyd-convergence`. The image attempts to build the draft.

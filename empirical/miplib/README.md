@@ -1,8 +1,8 @@
-# MIPLIB 2017 · open candidates
+# MIPLIB 2017 · open problems
 
-The 164 instances below were listed as open by both [MIPLIB v38](https://miplib.zib.de/downloads/miplib2017-v38.solu) and [LLM4MIP](https://llm4mip.github.io/instances/) in our 16 December 2026 snapshot. This is a candidate list. Research notes are AI-assisted drafts and published results have not been independently checked here.
+The 164 instances below were listed as open by both [MIPLIB v38](https://miplib.zib.de/downloads/miplib2017-v38.solu) and [LLM4MIP](https://llm4mip.github.io/instances/) in our 16 December 2026 snapshot. Research notes are AI-assisted drafts and published results have not been independently checked here.
 
-MIPLIB listed 210 open instances. We have set aside the 46 with an optimality claim in LLM4MIP, including two claims under tolerances. Four of the remaining cases have no published feasible vector.
+MIPLIB listed 210 open instances. We have set aside the [46 instances with an optimality claim in LLM4MIP](../../candidates/empirical/), including two claims under tolerances. Four of the remaining cases have no published feasible vector.
 
 ## Explore
 
@@ -31,7 +31,6 @@ We thank the MIPLIB contributors and [LLM4MIP](https://llm4mip.github.io/) autho
 
 | Instance | MIPLIB v38 | Research task |
 | --- | ---: | --- |
-
 | [bab3](problems/bab3/) | -656214.9542 | Improve or prove |
 | [bharat](problems/bharat/) | 3922741.676168655 | Improve or prove |
 | [bley_xs1](problems/bley_xs1/) | 3855895.859999982 | Improve or prove |

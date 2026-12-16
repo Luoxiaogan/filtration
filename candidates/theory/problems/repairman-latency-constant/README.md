@@ -40,5 +40,3 @@ The [database entry](https://ai-in-math-or.github.io/open-problems-in-or/problem
 ## Source record
 
 - [Open Problems in OR · W4385350470_p0](https://ai-in-math-or.github.io/open-problems-in-or/problem.html?id=W4385350470_p0) · [Mathematics of Operations Research](https://doi.org/10.1287/moor.2021.0286) · [Progress note 1](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W4385350470_p0/partial_progress/85.pdf)
-
-From [the Theory directory](../../), run `./run.sh --local problems/repairman-latency-constant` or `./run.sh --modal problems/repairman-latency-constant`. The image attempts to build the draft.

@@ -4,8 +4,8 @@ Open problems in operations research, with research environments for humans and 
 
 | Collection | Where to start |
 | --- | --- |
-| [Empirical · MIPLIB](empirical/miplib/) | Explore 164 candidate instances. Find a first feasible point, improve a layout, or narrow a bound. |
-| [Theory](theory/) | Read a research question alongside the paper and related attempts. Explore a Lean draft where available. |
+| [Empirical · MIPLIB](empirical/miplib/) | 164 instances. Find a first feasible point, improve a solution, or tighten a bound. |
+| [Theory](theory/) | 12 questions with papers and progress notes. Ten include Lean drafts. |
 
 ## Try a problem
 
@@ -34,6 +34,6 @@ The default request is 8 physical cores and 32 GiB of RAM with a 24-hour session
 
 ## About the collection
 
-The research notes and formal statements are AI-assisted drafts. Published values, solution claims and open status require independent review. The catalog separates submitted solution reports and questions with unresolved scope. We have not run solvers, replayed certificates or compiled the Lean drafts for this release.
+The research notes and formal statements are AI-assisted drafts. Published values, solution claims and open status require independent review. The [candidates directory](candidates/) holds records outside the selected collections, including unverified solution reports. We have not run solvers, replayed certificates or compiled the Lean drafts for this release.
 
 We thank the [MIPLIB](https://miplib.zib.de/) contributors, [LLM4MIP](https://llm4mip.github.io/) authors Yicheng Huang, Wenzhi Gao, Dongdong Ge, Madeleine Udell and Yinyu Ye, and [Open Problems in Operations Research](https://ai-in-math-or.github.io/open-problems-in-or/) authors Eric Fithian, Rad Niazadeh and Pranav Nuti. Each entry links to its sources.
