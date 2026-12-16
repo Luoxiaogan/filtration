@@ -1,38 +1,37 @@
 # Impartial selection with one nomination
 
-Each of *n* people nominates exactly one other person. A randomized rule picks a single winner. The rule is **impartial** if changing only your own nomination cannot change your chance of winning.
+> [Lean draft](Statement.lean) · AI-generated, uncompiled and awaiting mathematical review.
 
-Write Δ for the largest number of nominations received by anyone, and D for the number received by the winner. Can we get arbitrarily close to three quarters of Δ in expectation as the population grows?
+## Question
 
-More precisely, for every ε > 0, does there exist an N ≥ 2 such that for every n ≥ N there is an impartial rule satisfying
+Each of $n\ge 2$ participants nominates exactly one other participant. A profile $G$ is therefore a directed graph with outdegree one at every vertex and no self-loops. Write $d_G(i)$ for the number of nominations received by participant $i$ and $\Delta(G)=\max_i d_G(i)$.
+
+A randomized rule selects one winner, assigning probability $p_i(G)$ to participant $i$. The rule is **impartial** if changing only the nomination made by $i$ leaves $p_i(G)$ unchanged.
+
+Can impartial rules achieve an asymptotic worst-case approximation ratio of $3/4$?
+
+More precisely, for every $\varepsilon>0$, does there exist an integer $N\ge 2$ such that for every $n\ge N$ there is an impartial rule satisfying
 
 $$
-\mathbb E[D] \ge (3/4 - \varepsilon)\,\Delta
+\sum_{i=1}^{n}p_i(G)d_G(i)
+\ge \left(\frac34-\varepsilon\right)\Delta(G)
 $$
 
-for every valid nomination profile on n people? The rule may depend on ε and n. It must work across **all** profiles of that size.
+for every profile $G$ on $n$ participants?
 
-This is our asymptotic reading of the question in Section 5 of Cembrano, Fischer and Klimm, [Improved Bounds for Single-Nomination Impartial Selection](https://arxiv.org/pdf/2305.09998#page=14). See Section 2 for the model. A counterexample for a single small population would leave the asymptotic question open.
+## Source and progress
 
-## Formal statement
+Cembrano, Fischer and Klimm ask this question in [Section 5, p. 14](https://arxiv.org/pdf/2305.09998#page=14) of [*Improved Bounds for Single-Nomination Impartial Selection*](https://doi.org/10.1287/moor.2024.0431). They establish a uniform guarantee of $2105/3147$ and upper bounds converging to $3/4$. The [Open Problems in Operations Research entry](https://ai-in-math-or.github.io/open-problems-in-or/problem.html?id=W4411023035_p0) expresses the question using a limit inferior.
 
-[Statement.lean](Statement.lean) defines `Conjecture` as a proposition. This AI-generated draft awaits compilation and independent mathematical review. In particular, check the order of the quantifiers and the definition of impartiality.
+A [May 2026 research note](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W4411023035_p0/partial_progress/13.pdf) reports a guarantee of $3/4-3/(4n)$ when $\Delta(G)=2$ and an asymptotic guarantee of $12421/18558$ across all profiles. A [June 2026 note](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W4411023035_p0/partial_progress/pipeline_final_13.pdf) reports exact optima through seven participants and identifies a limitation of the published upper-bound argument. Neither note claims to settle the asymptotic question.
 
-## Explore
+## Modeling choices
 
-From the repository root, run
+The rule may depend on $n$ and $\varepsilon$. It must work simultaneously on every legal profile, including those with arbitrarily large maximum indegree. No symmetry or computational efficiency requirement is imposed.
 
-```sh
-cd theory
-./run.sh --local problems/impartial-selection
-```
+## Source records
 
-See the [shared Theory guide](../../README.md) for Modal, proof signatures and verification.
+- [Open Problems in OR · W4411023035_p0](https://ai-in-math-or.github.io/open-problems-in-or/problem.html?id=W4411023035_p0) · [Mathematics of Operations Research](https://doi.org/10.1287/moor.2024.0431) · [Progress note 1](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W4411023035_p0/partial_progress/13.pdf) · [Progress note 2](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W4411023035_p0/partial_progress/pipeline_final_13.pdf)
+- [Open Problems in OR · W4383558145_p0](https://ai-in-math-or.github.io/open-problems-in-or/problem.html?id=W4383558145_p0) · [Economics and Computation (EC)](https://doi.org/10.1145/3580507.3597693) · [Progress note 1](https://ai-in-math-or.github.io/open-problems-in-or/data/llm_math_export/solution_progress/W4383558145_p0/partial_progress/15.pdf)
 
-## Review the statement
-
-For a statement review, check three details against the paper.
-
-- `Profile.noSelf` excludes self-nominations. Other people may nominate the same person.
-- `Rule.total` and `Rule.nonneg` define a distribution. `Impartial` fixes only the probability of the voter whose nomination changes.
-- The existential choice of the rule precedes the universal quantifier over profiles. The approximation guarantee is a goal, never a field required of a rule.
+From [the Theory directory](../../), run `./run.sh --local problems/impartial-selection` or `./run.sh --modal problems/impartial-selection`. The image attempts to build the draft.
