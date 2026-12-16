@@ -1,6 +1,8 @@
-"""Start a research shell from a problem directory."""
+"""Start a research shell locally or on Modal."""
 import argparse
 from pathlib import Path
+import re
+from tempfile import TemporaryDirectory
 import shutil
 import subprocess
 import sys
@@ -14,7 +16,7 @@ def quantity(text, units):
     return int(text)
 
 
-def local(name, dockerfile, candidate):
+def local(name, dockerfile, candidate, context, work):
     if not shutil.which("docker"):
         sys.exit("Install Docker and start its engine before using --local.")
     if candidate:
@@ -25,13 +27,13 @@ def local(name, dockerfile, candidate):
         dest = "/answer.sol.gz" if candidate.suffix == ".gz" else "/answer.sol"
         args = ["--network=none", "--read-only", "-v", f"{candidate.resolve()}:{dest}:ro", name, dest]
     else:
-        Path("work").mkdir(exist_ok=True)
-        args = ["-it", "-v", f"{Path('work').resolve()}:/work", name, "bash"]
-    subprocess.run(["docker", "build", "-t", name, "-f", dockerfile, "."], check=True)
+        work.mkdir(parents=True, exist_ok=True)
+        args = ["-it", "-v", f"{work.resolve()}:/work", name, "bash"]
+    subprocess.run(["docker", "build", "-t", name, "-f", dockerfile, str(context)], check=True)
     return subprocess.call(["docker", "run", "--rm", *args])
 
 
-def remote(name, dockerfile, options):
+def remote(name, dockerfile, options, context):
     if sys.version_info < (3, 11):
         sys.exit("Modal mode needs Python 3.11 or newer.")
     import tomllib
@@ -49,7 +51,7 @@ def remote(name, dockerfile, options):
     print(f"Modal: {cpu} cores, {memory} MiB, {seconds}s. Save files under /work on volume {name}.")
     with modal.enable_output():
         app = modal.App.lookup("filtration", create_if_missing=True)
-        image = modal.Image.from_dockerfile(dockerfile, context_dir=".")
+        image = modal.Image.from_dockerfile(str(context / dockerfile), context_dir=str(context))
         volume = modal.Volume.from_name(name, create_if_missing=True)
         box = modal.Sandbox.create(
             "sleep", "infinity", app=app, image=image, cpu=cpu, memory=memory,
@@ -63,6 +65,24 @@ def remote(name, dockerfile, options):
             box.terminate()
 
 
+def launch(name, recipe, opts, context, work):
+    if opts.local:
+        return local(name, context / recipe, opts.check, context, work)
+    return remote(name, recipe, opts, context)
+
+
+def theory_session(problem, opts):
+    # Both backends see the same small context, even with many problems and drafts.
+    with TemporaryDirectory(prefix="filtration-") as staging:
+        context = Path(staging)
+        for filename in ("Dockerfile", "lakefile.toml", "lean-toolchain", "verify.sh"):
+            shutil.copy(filename, context)
+        for filename in ("README.md", "Statement.lean"):
+            shutil.copy(problem / filename, context)
+        return launch("filtration-" + problem.name, "Dockerfile", opts, context,
+                      Path("work") / problem.name)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -71,14 +91,25 @@ if __name__ == "__main__":
     parser.add_argument("--cpu", type=int)
     parser.add_argument("--memory", type=lambda s: quantity(s, {"gib": 1024, "gb": 1024, "mib": 1}))
     parser.add_argument("--timeout", type=lambda s: quantity(s, {"h": 3600, "m": 60, "s": 1}))
-    parser.add_argument("--check", type=Path, help="check a local solution offline after building the verifier")
+    theory = Path("problems").is_dir() and Path("lean-toolchain").is_file()
+    if theory:
+        parser.add_argument("problem", type=Path, help="e.g. problems/impartial-selection")
+        parser.set_defaults(check=None)
+    else:
+        parser.add_argument("--check", type=Path, help="check a local solution offline after building the verifier")
     opts = parser.parse_args()
-    tag = "filtration-" + Path.cwd().name
-    recipe = "Dockerfile" if Path("Dockerfile").exists() else "environment/Dockerfile"
-    if opts.local:
-        if any(v is not None for v in (opts.cpu, opts.memory, opts.timeout)):
-            parser.error("resource flags apply to --modal only")
-        sys.exit(local(tag, recipe, opts.check))
-    if opts.check:
+    if opts.local and any(v is not None for v in (opts.cpu, opts.memory, opts.timeout)):
+        parser.error("resource flags apply to --modal only")
+    if opts.modal and opts.check:
         parser.error("--check requires --local")
-    sys.exit(remote(tag, recipe, opts))
+    if theory:
+        problem = opts.problem
+        if (problem.parent != Path("problems")
+                or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", problem.name)
+                or problem.is_symlink()
+                or not all((problem / f).is_file() and not (problem / f).is_symlink()
+                           for f in ("README.md", "Statement.lean"))):
+            parser.error("expected a problem directory such as problems/impartial-selection")
+        sys.exit(theory_session(problem, opts))
+    sys.exit(launch("filtration-" + Path.cwd().name, "environment/Dockerfile",
+                    opts, Path("."), Path("work")))

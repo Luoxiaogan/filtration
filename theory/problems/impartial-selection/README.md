@@ -16,31 +16,20 @@ This is our asymptotic reading of the question in Section 5 of Cembrano, Fischer
 
 ## Formal statement
 
-[Statement.lean](Statement.lean) defines `FiltrationOR.ImpartialSelection.AsymptoticThreeQuarters` as a proposition. This AI-generated draft awaits compilation and independent mathematical review. In particular, check the order of the quantifiers and the definition of impartiality.
+[Statement.lean](Statement.lean) defines `Conjecture` as a proposition. This AI-generated draft awaits compilation and independent mathematical review. In particular, check the order of the quantifiers and the definition of impartiality.
 
 ## Explore
 
-From this directory, choose a [launch mode](../../README.md).
+From the repository root, run
 
 ```sh
-./run.sh --local
-# or
-./run.sh --modal --cpu 4 --memory 16GiB --timeout 2h
+cd theory
+./run.sh --local problems/impartial-selection
 ```
 
-The image builds the statement with Lean and mathlib v4.36.0. In the shell, work from `/app` and keep your own proof in `/work/Proof.lean`. Start the file with
+See the [shared Theory guide](../../README.md) for Modal, proof signatures and verification.
 
-```lean
-import Statement
-open FiltrationOR.ImpartialSelection
-#check AsymptoticThreeQuarters
-```
-
-Try proving the proposition or its negation. Run `lake env lean /work/Proof.lean` for diagnostics with file and line numbers. A successful build only checks the declarations present. The example above contains no proof.
-
-## Review a proposed proof
-
-Keep the statement in the image unchanged. In your own file, give the theorem the type `FiltrationOR.ImpartialSelection.AsymptoticThreeQuarters` or its negation. Inspect `#print axioms` on your theorem and review the Lean diagnostics. A proof depending on `sorryAx` or an extra assumption leaves the question open.
+## Review the statement
 
 For a statement review, check three details against the paper.
 

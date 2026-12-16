@@ -33,6 +33,10 @@ def Impartial {n : ℕ} (r : Rule n) : Prop :=
 noncomputable def expectedIndegree {n : ℕ} (r : Rule n) (g : Profile n) : ℝ :=
   ∑ i : Fin n, r.p g i * (indegree g i : ℝ)
 
+end FiltrationOR.ImpartialSelection
+
+open FiltrationOR.ImpartialSelection
+
 /--
 The open question in Section 5 of Cembrano, Fischer and Klimm,
 *Improved Bounds for Single-Nomination Impartial Selection*
@@ -41,12 +45,10 @@ The open question in Section 5 of Cembrano, Fischer and Klimm,
 For every positive ε, every sufficiently large population admits an
 impartial rule achieving a (3/4 − ε) guarantee on every legal profile.
 -/
-def AsymptoticThreeQuarters : Prop :=
+def Conjecture : Prop :=
   ∀ ε : ℝ, 0 < ε →
     ∃ N : ℕ, 2 ≤ N ∧
       ∀ n : ℕ, N ≤ n →
         ∃ r : Rule n, Impartial r ∧
           ∀ g : Profile n,
             ((3 : ℝ) / 4 - ε) * (maxIndegree g : ℝ) ≤ expectedIndegree r g
-
-end FiltrationOR.ImpartialSelection

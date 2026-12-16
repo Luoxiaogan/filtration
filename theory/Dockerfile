@@ -8,6 +8,8 @@ ENV PATH="/root/.elan/bin:${PATH}"
 WORKDIR /app
 COPY lean-toolchain lakefile.toml ./
 RUN lake update && lake exe cache get
-COPY Statement.lean ./
+COPY verify.sh ./
+RUN chmod +x verify.sh
+COPY Statement.lean README.md ./
 RUN lake build Statement
 CMD ["bash"]

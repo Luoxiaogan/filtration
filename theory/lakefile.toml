@@ -1,4 +1,4 @@
-name = "impartial_selection"
+name = "filtration_theory"
 defaultTargets = ["Statement"]
 
 [[lean_lib]]
