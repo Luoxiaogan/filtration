@@ -1,0 +1,17 @@
+name = "liu"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/liu.mps.gz"
+sha256 = "50599cbd1c0ea27d88e97fb3a53f1aae3d240a095c8c7baaa1f1408290c8f85f"
+
+[incumbent]
+objective = "1076"
+source = "https://miplib.zib.de/instance_details_liu.html"
+url = "https://miplib.zib.de/downloads/solutions/liu/10/liu.sol.gz"
+sha256 = "2b11e76041558a0b6df63c5611d7705a3f0bf1a629c21e34fd330c7097002c00"
+
+[modal]
+cpu = 8
+memory_mib = 32768
+timeout_seconds = 86400
