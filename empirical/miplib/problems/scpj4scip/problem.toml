@@ -1,0 +1,15 @@
+name = "scpj4scip"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/scpj4scip.mps.gz"
+sha256 = "df89aed179b4670acd415f981377794e4f90eb9d86b2ef927de13c46708d4080"
+
+[published]
+source = "https://miplib.zib.de/instance_details_scpj4scip.html"
+version = "v38"
+objective = "128"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/scpj4scip/4/scpj4scip.sol.gz"

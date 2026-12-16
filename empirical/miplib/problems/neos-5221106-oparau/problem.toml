@@ -1,0 +1,15 @@
+name = "neos-5221106-oparau"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-5221106-oparau.mps.gz"
+sha256 = "788ac2b03e5a11b39b58e616663ed598cc9523e64ff195c7c8d038e3b4459d2d"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-5221106-oparau.html"
+version = "v38"
+objective = "50.47999999999979"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-5221106-oparau/7/neos-5221106-oparau.sol.gz"

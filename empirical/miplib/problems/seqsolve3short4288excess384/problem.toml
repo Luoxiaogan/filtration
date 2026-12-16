@@ -1,0 +1,14 @@
+name = "seqsolve3short4288excess384"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/seqsolve3short4288excess384.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_seqsolve3short4288excess384.html"
+version = "v38"
+objective = "-40207.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/seqsolve3short4288excess384/4/seqsolve3short4288excess384.sol.gz"

@@ -1,0 +1,15 @@
+name = "t1717"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/t1717.mps.gz"
+sha256 = "f2672f9861745d4c8925a40c7cf9344870c7b2da6136b1d331b176e4e22fc8bb"
+
+[published]
+source = "https://miplib.zib.de/instance_details_t1717.html"
+version = "v38"
+objective = "151853.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/t1717/9/t1717.sol.gz"

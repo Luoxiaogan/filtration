@@ -1,0 +1,14 @@
+name = "neos-3691541-lonja"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-3691541-lonja.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-3691541-lonja.html"
+version = "v38"
+objective = "-0.02423512637"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-3691541-lonja/5/neos-3691541-lonja.sol.gz"

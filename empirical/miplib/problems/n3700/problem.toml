@@ -1,0 +1,15 @@
+name = "n3700"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/n3700.mps.gz"
+sha256 = "deabadfabfacf4cecc49aaad180a6183a9d5de0b3ec73a888263dbd921f073bc"
+
+[published]
+source = "https://miplib.zib.de/instance_details_n3700.html"
+version = "v38"
+objective = "1177075.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/n3700/8/n3700.sol.gz"

@@ -1,0 +1,10 @@
+name = "neos-3355323-arnon"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-3355323-arnon.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-3355323-arnon.html"
+version = "v38"
+compare = false

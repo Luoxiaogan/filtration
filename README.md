@@ -1,36 +1,39 @@
 # Filtration
 
-Open problems in operations research, with a research environment for each one.
+Open problems in operations research, with research environments for humans and AI agents.
 
-| Problem | Open question |
+| Collection | Where to start |
 | --- | --- |
-| [MIPLIB · liu](empirical/miplib/liu/) | Can a circuit layout cost less than 1,076? Can this value be proved optimal? |
-| [Single-nomination impartial selection](theory/problems/impartial-selection/) | Can impartial selection approach a 3/4 guarantee as the population grows? |
+| [Empirical · MIPLIB](empirical/miplib/) | Explore 164 candidate instances. Find a first feasible point, improve a layout, or narrow a bound. |
+| [Theory](theory/) | Read a research question alongside the paper and related attempts. Explore a Lean draft where available. |
 
-## Start a research session
+## Try a problem
 
-Install Python 3 and Docker for local work. For [Theory](theory/), start from the repository root and select a problem.
+Pick a question and give its directory to your agent. For example, copy the following after cloning this repository.
 
-```sh
-cd theory
-./run.sh --local problems/impartial-selection
-```
+> Read `empirical/miplib/problems/liu/README.md` and the linked sources. Summarize what is known and what remains open. Propose one approach. Ask me before spending compute, then save your work under `/work` in the chosen sandbox.
 
-For the empirical layout problem, run the following from the repository root.
+For local Docker, install Python 3 and Docker, start the engine and run one of the following from the repository root.
 
 ```sh
-cd empirical/miplib/liu
-./run.sh --local
+./empirical/miplib/run.sh --local problems/liu
+./theory/run.sh --local problems/impartial-selection
 ```
 
-This builds the image and opens a shell with network access. The launcher adds no local time or CPU limits. Save files under `/work` to keep them in the local workspace after exit.
+Both commands build an image and open a networked shell without extra local time or CPU limits. Files under `/work` persist in the collection’s `work/<problem-id>/` directory. The first build downloads dependencies. A Lean draft may need revision before it builds.
 
-For a remote CPU sandbox, install the [Modal Python SDK](https://modal.com/docs/guide) in a Python 3.11+ environment and authenticate with `python3 -m modal setup`. For the layout problem, run the following from `empirical/miplib/liu/`.
+## Use a remote CPU sandbox
+
+Install the [Modal Python SDK](https://modal.com/docs/guide) in a Python 3.11+ environment and authenticate with `python3 -m modal setup`. For example, run
 
 ```sh
-./run.sh --modal --cpu 4 --memory 16GiB --timeout 2h
+./empirical/miplib/run.sh --modal problems/liu --cpu 4 --memory 16GiB --timeout 2h
 ```
 
-The default request is 8 physical cores and 32 GiB of RAM with a 24-hour session limit. Bare memory values are MiB and bare times are seconds. [Modal charges](https://modal.com/pricing) apply, including for requested resources while idle. Exit the shell to terminate the sandbox. Remote `/work` uses a named Modal volume, separate from local files. For example, retrieve a saved solution with `modal volume get filtration-liu answer.sol .`.
+The default request is 8 physical cores and 32 GiB of RAM with a 24-hour session limit. Bare memory values are MiB and bare times are seconds. [Modal charges](https://modal.com/pricing) apply, including for requested resources while idle. Exit the shell to terminate the sandbox. Remote `/work` uses a named Modal volume, separate from local files. Retrieve a saved solution with `modal volume get filtration-liu answer.sol .`.
 
-Keep drafts and experiments in `/work`. The problem directories hold the questions and their environments.
+## About the collection
+
+The research notes and formal statements are AI-assisted drafts. Published values, solution claims and open status require independent review. The catalog separates submitted solution reports and questions with unresolved scope. We have not run solvers, replayed certificates or compiled the Lean drafts for this release.
+
+We thank the [MIPLIB](https://miplib.zib.de/) contributors, [LLM4MIP](https://llm4mip.github.io/) authors Yicheng Huang, Wenzhi Gao, Dongdong Ge, Madeleine Udell and Yinyu Ye, and [Open Problems in Operations Research](https://ai-in-math-or.github.io/open-problems-in-or/) authors Eric Fithian, Rad Niazadeh and Pranav Nuti. Each entry links to its sources.

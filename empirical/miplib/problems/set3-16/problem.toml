@@ -1,0 +1,15 @@
+name = "set3-16"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/set3-16.mps.gz"
+sha256 = "2f5e7e75a84cb4dc3fc5b43f011fd2d4a8acdef3bcb4a117ed812e6a2b9fcad5"
+
+[published]
+source = "https://miplib.zib.de/instance_details_set3-16.html"
+version = "v38"
+objective = "134040.4097522878"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/set3-16/2/set3-16.sol.gz"

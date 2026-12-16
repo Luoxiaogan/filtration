@@ -1,0 +1,14 @@
+name = "sing17"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/sing17.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_sing17.html"
+version = "v38"
+objective = "36155955.65007154"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/sing17/6/sing17.sol.gz"

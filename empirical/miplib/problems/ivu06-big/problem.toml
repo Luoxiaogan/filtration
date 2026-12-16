@@ -1,0 +1,14 @@
+name = "ivu06-big"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ivu06-big.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ivu06-big.html"
+version = "v38"
+objective = "136.612331743"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ivu06-big/5/ivu06-big.sol.gz"

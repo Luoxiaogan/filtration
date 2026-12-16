@@ -1,0 +1,14 @@
+name = "scpm1"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/scpm1.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_scpm1.html"
+version = "v38"
+objective = "540.0"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/scpm1/8/scpm1.sol.gz"

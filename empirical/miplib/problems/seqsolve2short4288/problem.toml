@@ -1,0 +1,14 @@
+name = "seqsolve2short4288"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/seqsolve2short4288.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_seqsolve2short4288.html"
+version = "v38"
+objective = "83.9999999999994"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/seqsolve2short4288/1/seqsolve2short4288.sol.gz"

@@ -1,0 +1,14 @@
+name = "neos-4230265-orari"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-4230265-orari.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-4230265-orari.html"
+version = "v38"
+objective = "53670.01293882429"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-4230265-orari/4/neos-4230265-orari.sol.gz"

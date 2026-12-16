@@ -1,0 +1,15 @@
+name = "r4l4-02-tree-bounds-50"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/r4l4-02-tree-bounds-50.mps.gz"
+sha256 = "f6dedac412b6d9e9c6ee4ad0a91c92c27027d031efcd25a62dc4a26eb39d33f3"
+
+[published]
+source = "https://miplib.zib.de/instance_details_r4l4-02-tree-bounds-50.html"
+version = "v38"
+objective = "497771600.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/r4l4-02-tree-bounds-50/13/r4l4-02-tree-bounds-50.sol.gz"

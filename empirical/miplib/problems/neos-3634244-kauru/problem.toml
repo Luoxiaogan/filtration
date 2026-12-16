@@ -1,0 +1,14 @@
+name = "neos-3634244-kauru"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-3634244-kauru.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-3634244-kauru.html"
+version = "v38"
+objective = "1398.014670518538"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-3634244-kauru/2/neos-3634244-kauru.sol.gz"

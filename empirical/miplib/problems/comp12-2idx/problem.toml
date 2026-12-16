@@ -1,0 +1,15 @@
+name = "comp12-2idx"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/comp12-2idx.mps.gz"
+sha256 = "5c3b597c3d999d4298dfb52fd6589838445752a59590b10c0cc20744453643ce"
+
+[published]
+source = "https://miplib.zib.de/instance_details_comp12-2idx.html"
+version = "v38"
+objective = "274.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/comp12-2idx/6/comp12-2idx.sol.gz"

@@ -1,0 +1,15 @@
+name = "core2586-950"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/core2586-950.mps.gz"
+sha256 = "a906fd42549287b0604e682167fe867f81ba2b41c2ed76ec4f2fa8e24f5f6dc5"
+
+[published]
+source = "https://miplib.zib.de/instance_details_core2586-950.html"
+version = "v38"
+objective = "944.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/core2586-950/4/core2586-950.sol.gz"

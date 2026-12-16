@@ -1,0 +1,15 @@
+name = "ramos3"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ramos3.mps.gz"
+sha256 = "2d2d27fa5371defa54ff0d5899ef84e3a56c79c321815e6bfed5d5e3a16effe2"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ramos3.html"
+version = "v38"
+objective = "186.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ramos3/4/ramos3.sol.gz"

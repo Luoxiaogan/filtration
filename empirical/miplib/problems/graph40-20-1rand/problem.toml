@@ -1,0 +1,15 @@
+name = "graph40-20-1rand"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/graph40-20-1rand.mps.gz"
+sha256 = "3b5d4b0a62c884d446ecfb97049da2fab81cd949b55189871e9413af3a0bc649"
+
+[published]
+source = "https://miplib.zib.de/instance_details_graph40-20-1rand.html"
+version = "v38"
+objective = "-15"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/graph40-20-1rand/2/graph40-20-1rand.sol.gz"

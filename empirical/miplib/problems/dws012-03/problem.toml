@@ -1,0 +1,14 @@
+name = "dws012-03"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/dws012-03.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_dws012-03.html"
+version = "v38"
+objective = "139953.3961534441"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/dws012-03/4/dws012-03.sol.gz"

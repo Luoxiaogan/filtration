@@ -1,0 +1,15 @@
+name = "sorrell7"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/sorrell7.mps.gz"
+sha256 = "11b427bdaf61e4d7b54268b26bdf37707a446df82e6e7cbcce88751ad1997b45"
+
+[published]
+source = "https://miplib.zib.de/instance_details_sorrell7.html"
+version = "v38"
+objective = "-198.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/sorrell7/8/sorrell7.sol.gz"

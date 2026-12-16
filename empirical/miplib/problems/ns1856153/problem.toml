@@ -1,0 +1,15 @@
+name = "ns1856153"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ns1856153.mps.gz"
+sha256 = "f52ae202906c0df1bcc804b679c647cff2e62607c2b78301dff8b5d9f51a13b4"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ns1856153.html"
+version = "v38"
+objective = "34.0165195190948"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ns1856153/6/ns1856153.sol.gz"

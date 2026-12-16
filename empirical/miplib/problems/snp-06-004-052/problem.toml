@@ -1,0 +1,14 @@
+name = "snp-06-004-052"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/snp-06-004-052.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_snp-06-004-052.html"
+version = "v38"
+objective = "1869531794.244977"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/snp-06-004-052/4/snp-06-004-052.sol.gz"

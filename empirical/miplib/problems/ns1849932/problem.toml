@@ -1,0 +1,14 @@
+name = "ns1849932"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ns1849932.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ns1849932.html"
+version = "v38"
+objective = "597.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ns1849932/10/ns1849932.sol.gz"

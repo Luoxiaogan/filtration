@@ -1,0 +1,15 @@
+name = "rmine11"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/rmine11.mps.gz"
+sha256 = "c78691fd9a3aba94f6a74cc62701e41f42d086125dd586bbd96f6d067aafafb1"
+
+[published]
+source = "https://miplib.zib.de/instance_details_rmine11.html"
+version = "v38"
+objective = "-2508.404144"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/rmine11/1/rmine11.sol.gz"

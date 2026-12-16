@@ -1,0 +1,14 @@
+name = "rmine13"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/rmine13.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_rmine13.html"
+version = "v38"
+objective = "-3495.434776"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/rmine13/4/rmine13.sol.gz"

@@ -1,0 +1,15 @@
+name = "dano3mip"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/dano3mip.mps.gz"
+sha256 = "2684bf9265ce303a7a30b115b6cf2faa60b3177620f95e52b444eedc99b683a8"
+
+[published]
+source = "https://miplib.zib.de/instance_details_dano3mip.html"
+version = "v38"
+objective = "655.0326086956521"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/dano3mip/8/dano3mip.sol.gz"

@@ -1,0 +1,14 @@
+name = "ns1690781"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ns1690781.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ns1690781.html"
+version = "v38"
+objective = "-929.7106224059996"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ns1690781/6/ns1690781.sol.gz"

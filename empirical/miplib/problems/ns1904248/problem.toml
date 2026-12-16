@@ -1,0 +1,14 @@
+name = "ns1904248"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ns1904248.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ns1904248.html"
+version = "v38"
+objective = "35.26253511097558"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ns1904248/8/ns1904248.sol.gz"

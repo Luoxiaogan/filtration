@@ -1,0 +1,14 @@
+name = "ds-big"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ds-big.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ds-big.html"
+version = "v38"
+objective = "187.3335805"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ds-big/8/ds-big.sol.gz"

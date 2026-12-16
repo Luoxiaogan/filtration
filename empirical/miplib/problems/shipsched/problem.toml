@@ -1,0 +1,14 @@
+name = "shipsched"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/shipsched.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_shipsched.html"
+version = "v38"
+objective = "111919.8337342348"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/shipsched/5/shipsched.sol.gz"

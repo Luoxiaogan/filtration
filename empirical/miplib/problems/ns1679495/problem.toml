@@ -1,0 +1,14 @@
+name = "ns1679495"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ns1679495.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ns1679495.html"
+version = "v38"
+objective = "2642035.189963045"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ns1679495/5/ns1679495.sol.gz"

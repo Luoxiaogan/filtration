@@ -1,0 +1,15 @@
+name = "ns1905797"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ns1905797.mps.gz"
+sha256 = "510f8d4863756bbf931592a965e00e03a705455ad1cf28994226064d6f592021"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ns1905797.html"
+version = "v38"
+objective = "13.59658"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ns1905797/7/ns1905797.sol.gz"

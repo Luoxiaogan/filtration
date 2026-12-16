@@ -1,0 +1,14 @@
+name = "rwth-timetable"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/rwth-timetable.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_rwth-timetable.html"
+version = "v38"
+objective = "770804.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/rwth-timetable/10/rwth-timetable.sol.gz"

@@ -1,0 +1,14 @@
+name = "lr1dr12vc10v70b-t360"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/lr1dr12vc10v70b-t360.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_lr1dr12vc10v70b-t360.html"
+version = "v38"
+objective = "989795.604520138"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/lr1dr12vc10v70b-t360/6/lr1dr12vc10v70b-t360.sol.gz"

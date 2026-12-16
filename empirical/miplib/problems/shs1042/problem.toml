@@ -1,0 +1,14 @@
+name = "shs1042"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/shs1042.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_shs1042.html"
+version = "v38"
+objective = "11070.7015802402"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/shs1042/3/shs1042.sol.gz"

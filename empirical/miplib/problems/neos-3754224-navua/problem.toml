@@ -1,0 +1,14 @@
+name = "neos-3754224-navua"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-3754224-navua.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-3754224-navua.html"
+version = "v38"
+objective = "52769.6101074"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-3754224-navua/5/neos-3754224-navua.sol.gz"

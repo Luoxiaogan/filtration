@@ -1,0 +1,14 @@
+name = "neos-1420546"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-1420546.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-1420546.html"
+version = "v38"
+objective = "22936.28497777"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-1420546/6/neos-1420546.sol.gz"

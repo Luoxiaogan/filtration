@@ -1,0 +1,15 @@
+name = "dc1l"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/dc1l.mps.gz"
+sha256 = "49d40810273a4948b8b56be538b46575b566afa2f133094a4a687f05ab7604f5"
+
+[published]
+source = "https://miplib.zib.de/instance_details_dc1l.html"
+version = "v38"
+objective = "1757816.6901"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/dc1l/8/dc1l.sol.gz"

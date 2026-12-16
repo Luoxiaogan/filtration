@@ -1,0 +1,14 @@
+name = "kottenpark09"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/kottenpark09.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_kottenpark09.html"
+version = "v38"
+objective = "370.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/kottenpark09/5/kottenpark09.sol.gz"

@@ -1,0 +1,15 @@
+name = "milo-v13-4-3d-4-0"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/milo-v13-4-3d-4-0.mps.gz"
+sha256 = "7d4aabe0b2c5d9f15e86b463851edfbdfbb413c5fb28c468306848b1790f81df"
+
+[published]
+source = "https://miplib.zib.de/instance_details_milo-v13-4-3d-4-0.html"
+version = "v38"
+objective = "358152.2621937089"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/milo-v13-4-3d-4-0/2/milo-v13-4-3d-4-0.sol.gz"

@@ -1,0 +1,14 @@
+name = "ivu59"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ivu59.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ivu59.html"
+version = "v38"
+objective = "889.6683342400001"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ivu59/7/ivu59.sol.gz"

@@ -1,0 +1,14 @@
+name = "sct5"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/sct5.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_sct5.html"
+version = "v38"
+objective = "-228.1314544555559"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/sct5/5/sct5.sol.gz"

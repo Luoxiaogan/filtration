@@ -20,10 +20,10 @@ def local(name, dockerfile, candidate, context, work):
     if not shutil.which("docker"):
         sys.exit("Install Docker and start its engine before using --local.")
     if candidate:
-        if not Path("tests/Dockerfile").exists() or not candidate.is_file():
+        if not candidate.is_file():
             sys.exit("--check requires an existing solution in a supported empirical problem.")
         name += "-check"
-        dockerfile = "tests/Dockerfile"
+        dockerfile = context / "tests/Dockerfile"
         dest = "/answer.sol.gz" if candidate.suffix == ".gz" else "/answer.sol"
         args = ["--network=none", "--read-only", "-v", f"{candidate.resolve()}:{dest}:ro", name, dest]
     else:
@@ -41,7 +41,7 @@ def remote(name, dockerfile, options, context):
         import modal
     except ImportError:
         sys.exit("Install modal in your Python environment and run python3 -m modal setup.")
-    config = Path("problem.toml")
+    config = context / "problem.toml"
     defaults = tomllib.loads(config.read_text()).get("modal", {}) if config.exists() else {}
     cpu = options.cpu if options.cpu is not None else defaults.get("cpu", 8)
     memory = options.memory if options.memory is not None else defaults.get("memory_mib", 32768)
@@ -71,16 +71,26 @@ def launch(name, recipe, opts, context, work):
     return remote(name, recipe, opts, context)
 
 
-def theory_session(problem, opts):
-    # Both backends see the same small context, even with many problems and drafts.
+def session(problem, theory, opts):
+    # Both backends see only the selected problem and shared tools.
     with TemporaryDirectory(prefix="filtration-") as staging:
         context = Path(staging)
-        for filename in ("Dockerfile", "lakefile.toml", "lean-toolchain", "verify.sh"):
-            shutil.copy(filename, context)
-        for filename in ("README.md", "Statement.lean"):
+        if theory:
+            recipe = "Dockerfile"
+            files = ("Dockerfile", "lakefile.toml", "lean-toolchain", "verify.sh")
+            definition = "Statement.lean"
+        else:
+            recipe = "environment/Dockerfile"
+            files = (recipe, "fetch.py", "tests/Dockerfile", "tests/mps_check.py", "tests/verify.py")
+            definition = "problem.toml"
+        for filename in files:
+            dest = context / filename
+            dest.parent.mkdir(exist_ok=True)
+            shutil.copy(filename, dest)
+        for filename in ("README.md", definition):
             shutil.copy(problem / filename, context)
-        return launch("filtration-" + problem.name, "Dockerfile", opts, context,
-                      Path("work") / problem.name)
+        tag = "filtration-" + problem.name.lower().replace("_", "-")
+        return launch(tag, recipe, opts, context, Path("work") / problem.name)
 
 
 if __name__ == "__main__":
@@ -92,8 +102,8 @@ if __name__ == "__main__":
     parser.add_argument("--memory", type=lambda s: quantity(s, {"gib": 1024, "gb": 1024, "mib": 1}))
     parser.add_argument("--timeout", type=lambda s: quantity(s, {"h": 3600, "m": 60, "s": 1}))
     theory = Path("problems").is_dir() and Path("lean-toolchain").is_file()
+    parser.add_argument("problem", type=Path, help="directory under problems/")
     if theory:
-        parser.add_argument("problem", type=Path, help="e.g. problems/impartial-selection")
         parser.set_defaults(check=None)
     else:
         parser.add_argument("--check", type=Path, help="check a local solution offline after building the verifier")
@@ -102,14 +112,12 @@ if __name__ == "__main__":
         parser.error("resource flags apply to --modal only")
     if opts.modal and opts.check:
         parser.error("--check requires --local")
-    if theory:
-        problem = opts.problem
-        if (problem.parent != Path("problems")
-                or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", problem.name)
-                or problem.is_symlink()
-                or not all((problem / f).is_file() and not (problem / f).is_symlink()
-                           for f in ("README.md", "Statement.lean"))):
-            parser.error("expected a problem directory such as problems/impartial-selection")
-        sys.exit(theory_session(problem, opts))
-    sys.exit(launch("filtration-" + Path.cwd().name, "environment/Dockerfile",
-                    opts, Path("."), Path("work")))
+    problem = opts.problem
+    definition = "Statement.lean" if theory else "problem.toml"
+    if (problem.parent != Path("problems")
+            or not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", problem.name)
+            or problem.is_symlink()
+            or not all((problem / f).is_file() and not (problem / f).is_symlink()
+                       for f in ("README.md", definition))):
+        parser.error(f"expected problems/<id> with README.md and {definition}")
+    sys.exit(session(problem, theory, opts))

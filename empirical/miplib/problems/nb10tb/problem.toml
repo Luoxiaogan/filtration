@@ -1,0 +1,14 @@
+name = "nb10tb"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/nb10tb.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_nb10tb.html"
+version = "v38"
+objective = "13796452423.08137"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/nb10tb/3/nb10tb.sol.gz"

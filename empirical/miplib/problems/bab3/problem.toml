@@ -1,0 +1,14 @@
+name = "bab3"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/bab3.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_bab3.html"
+version = "v38"
+objective = "-656214.9542"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/bab3/2/bab3.sol.gz"

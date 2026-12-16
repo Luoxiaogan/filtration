@@ -1,0 +1,14 @@
+name = "neos-4545615-waita"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-4545615-waita.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-4545615-waita.html"
+version = "v38"
+objective = "6305.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-4545615-waita/5/neos-4545615-waita.sol.gz"

@@ -1,0 +1,14 @@
+name = "scpl4"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/scpl4.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_scpl4.html"
+version = "v38"
+objective = "259.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/scpl4/4/scpl4.sol.gz"

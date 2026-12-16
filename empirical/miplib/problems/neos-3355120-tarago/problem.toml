@@ -1,0 +1,14 @@
+name = "neos-3355120-tarago"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-3355120-tarago.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-3355120-tarago.html"
+version = "v38"
+objective = "-11116112.21661853"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-3355120-tarago/5/neos-3355120-tarago.sol.gz"

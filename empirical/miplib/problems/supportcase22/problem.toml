@@ -1,0 +1,14 @@
+name = "supportcase22"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/supportcase22.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_supportcase22.html"
+version = "v38"
+objective = "110.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/supportcase22/3/supportcase22.sol.gz"

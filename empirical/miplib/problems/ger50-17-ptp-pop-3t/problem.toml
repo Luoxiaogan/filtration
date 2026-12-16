@@ -1,0 +1,15 @@
+name = "ger50-17-ptp-pop-3t"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ger50-17-ptp-pop-3t.mps.gz"
+sha256 = "8dcb784e3145ac52d395cded5aaefc977e7837139ddec24f428fb2904dfcb744"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ger50-17-ptp-pop-3t.html"
+version = "v38"
+objective = "5219.444"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ger50-17-ptp-pop-3t/6/ger50-17-ptp-pop-3t.sol.gz"

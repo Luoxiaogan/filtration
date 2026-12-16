@@ -1,0 +1,15 @@
+name = "graphdraw-mainerd"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/graphdraw-mainerd.mps.gz"
+sha256 = "922559b42529658ad1a1cf2539364cdde65122c2457aed7186d66a344ecf986f"
+
+[published]
+source = "https://miplib.zib.de/instance_details_graphdraw-mainerd.html"
+version = "v38"
+objective = "38841.9999999991"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/graphdraw-mainerd/6/graphdraw-mainerd.sol.gz"

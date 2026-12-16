@@ -1,0 +1,14 @@
+name = "splan1"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/splan1.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_splan1.html"
+version = "v38"
+objective = "-194873.5213"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/splan1/9/splan1.sol.gz"

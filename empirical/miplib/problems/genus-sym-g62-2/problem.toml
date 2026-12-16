@@ -1,0 +1,15 @@
+name = "genus-sym-g62-2"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/genus-sym-g62-2.mps.gz"
+sha256 = "fa5e5a27ac21e571f6561fc9a26b6148f0c88276e656baf1cd51633cd3168d2e"
+
+[published]
+source = "https://miplib.zib.de/instance_details_genus-sym-g62-2.html"
+version = "v38"
+objective = "-38.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/genus-sym-g62-2/5/genus-sym-g62-2.sol.gz"

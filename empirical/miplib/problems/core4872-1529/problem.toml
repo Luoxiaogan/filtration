@@ -1,0 +1,15 @@
+name = "core4872-1529"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/core4872-1529.mps.gz"
+sha256 = "20db8aa3bf0cc9619df3f08b5fcbb5ea51dfa25f3f2adad2ef2e5bcdd29f9c68"
+
+[published]
+source = "https://miplib.zib.de/instance_details_core4872-1529.html"
+version = "v38"
+objective = "1526.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/core4872-1529/6/core4872-1529.sol.gz"

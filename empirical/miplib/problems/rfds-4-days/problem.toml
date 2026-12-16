@@ -1,0 +1,14 @@
+name = "rfds-4-days"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/rfds-4-days.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_rfds-4-days.html"
+version = "v38"
+objective = "-1129915.8646"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/rfds-4-days/5/rfds-4-days.sol.gz"

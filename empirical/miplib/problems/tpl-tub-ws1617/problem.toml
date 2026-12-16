@@ -1,0 +1,14 @@
+name = "tpl-tub-ws1617"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/tpl-tub-ws1617.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_tpl-tub-ws1617.html"
+version = "v38"
+objective = "121064.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/tpl-tub-ws1617/8/tpl-tub-ws1617.sol.gz"

@@ -1,0 +1,15 @@
+name = "sct1"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/sct1.mps.gz"
+sha256 = "49423b96c7a5f3c64590ec8f283d0111e4a7730348693e5c1f53df09542fb7a2"
+
+[published]
+source = "https://miplib.zib.de/instance_details_sct1.html"
+version = "v38"
+objective = "-188.2365918595863"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/sct1/3/sct1.sol.gz"

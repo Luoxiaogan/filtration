@@ -1,0 +1,14 @@
+name = "eva1aprime6x6opt"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/eva1aprime6x6opt.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_eva1aprime6x6opt.html"
+version = "v38"
+objective = "-18.10146978964996"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/eva1aprime6x6opt/6/eva1aprime6x6opt.sol.gz"

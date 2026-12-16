@@ -1,0 +1,14 @@
+name = "s82"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/s82.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_s82.html"
+version = "v38"
+objective = "-33.79954881685328"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/s82/6/s82.sol.gz"

@@ -1,0 +1,15 @@
+name = "graphdraw-grafo2"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/graphdraw-grafo2.mps.gz"
+sha256 = "a5528a5b80f4405206449e26933e69eb5c2465bceff303a5086a572b80bdbfed"
+
+[published]
+source = "https://miplib.zib.de/instance_details_graphdraw-grafo2.html"
+version = "v38"
+objective = "67378.5"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/graphdraw-grafo2/11/graphdraw-grafo2.sol.gz"

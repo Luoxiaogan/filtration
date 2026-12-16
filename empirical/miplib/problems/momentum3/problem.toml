@@ -1,0 +1,14 @@
+name = "momentum3"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/momentum3.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_momentum3.html"
+version = "v38"
+objective = "170594.3130859724"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/momentum3/7/momentum3.sol.gz"

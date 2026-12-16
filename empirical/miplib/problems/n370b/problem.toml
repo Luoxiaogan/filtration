@@ -1,0 +1,14 @@
+name = "n370b"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/n370b.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_n370b.html"
+version = "v38"
+objective = "1180058.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/n370b/9/n370b.sol.gz"

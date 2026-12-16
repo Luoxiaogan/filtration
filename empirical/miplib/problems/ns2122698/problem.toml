@@ -1,0 +1,15 @@
+name = "ns2122698"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ns2122698.mps.gz"
+sha256 = "d5336635229fc382361fdf880746ca83e605872f12f8d9396bca842ada3836af"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ns2122698.html"
+version = "v38"
+objective = "68749.99988531263"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ns2122698/4/ns2122698.sol.gz"

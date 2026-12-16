@@ -1,0 +1,15 @@
+name = "nsr8k"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/nsr8k.mps.gz"
+sha256 = "68b2bd27b0a3b7105fced74e276375574e3fca122881aaa433a2f6422884bd51"
+
+[published]
+source = "https://miplib.zib.de/instance_details_nsr8k.html"
+version = "v38"
+objective = "17828246.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/nsr8k/8/nsr8k.sol.gz"

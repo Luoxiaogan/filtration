@@ -1,0 +1,14 @@
+name = "pb-grow22"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/pb-grow22.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_pb-grow22.html"
+version = "v38"
+objective = "-449544.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/pb-grow22/14/pb-grow22.sol.gz"

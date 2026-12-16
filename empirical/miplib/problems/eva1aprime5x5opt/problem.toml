@@ -1,0 +1,15 @@
+name = "eva1aprime5x5opt"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/eva1aprime5x5opt.mps.gz"
+sha256 = "20eb8329ba8f417f782a89a22b1d1cfb9f6064536a5e16887879f5f90b224af4"
+
+[published]
+source = "https://miplib.zib.de/instance_details_eva1aprime5x5opt.html"
+version = "v38"
+objective = "-17.94807560443689"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/eva1aprime5x5opt/4/eva1aprime5x5opt.sol.gz"

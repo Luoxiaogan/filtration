@@ -1,0 +1,14 @@
+name = "lr1dr04vc05v17a-t360"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/lr1dr04vc05v17a-t360.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_lr1dr04vc05v17a-t360.html"
+version = "v38"
+objective = "248532.5315894108"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/lr1dr04vc05v17a-t360/10/lr1dr04vc05v17a-t360.sol.gz"

@@ -1,0 +1,15 @@
+name = "core4284-1064"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/core4284-1064.mps.gz"
+sha256 = "16e642ebc5eb6b1d0cc4e4974e98d59043463237b5ec0daf625021173bd53f39"
+
+[published]
+source = "https://miplib.zib.de/instance_details_core4284-1064.html"
+version = "v38"
+objective = "1061.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/core4284-1064/5/core4284-1064.sol.gz"

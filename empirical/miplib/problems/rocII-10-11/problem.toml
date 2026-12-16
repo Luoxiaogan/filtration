@@ -1,0 +1,14 @@
+name = "rocII-10-11"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/rocII-10-11.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_rocII-10-11.html"
+version = "v38"
+objective = "-11.80052120833255"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/rocII-10-11/7/rocII-10-11.sol.gz"

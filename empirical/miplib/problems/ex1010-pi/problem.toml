@@ -1,0 +1,15 @@
+name = "ex1010-pi"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ex1010-pi.mps.gz"
+sha256 = "05e2a67ffff4e28912ce90ef60b9dd855257c1e36fca2a8b87981983d9edbdf8"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ex1010-pi.html"
+version = "v38"
+objective = "233.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ex1010-pi/6/ex1010-pi.sol.gz"

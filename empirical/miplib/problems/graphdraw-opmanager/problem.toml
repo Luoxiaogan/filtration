@@ -1,0 +1,15 @@
+name = "graphdraw-opmanager"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/graphdraw-opmanager.mps.gz"
+sha256 = "55aa55b4da411f483714de187f2c9a7700a8da53ec8b00809f3b98a692185fc3"
+
+[published]
+source = "https://miplib.zib.de/instance_details_graphdraw-opmanager.html"
+version = "v38"
+objective = "98309.5"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/graphdraw-opmanager/11/graphdraw-opmanager.sol.gz"

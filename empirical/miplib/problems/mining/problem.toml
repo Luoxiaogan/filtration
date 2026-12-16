@@ -1,0 +1,14 @@
+name = "mining"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/mining.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_mining.html"
+version = "v38"
+objective = "-833595653.7633708"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/mining/7/mining.sol.gz"

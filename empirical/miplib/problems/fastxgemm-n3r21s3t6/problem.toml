@@ -1,0 +1,15 @@
+name = "fastxgemm-n3r21s3t6"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/fastxgemm-n3r21s3t6.mps.gz"
+sha256 = "210e76e09285ab346c1ae92155d5fc88efeeaafe96a4b5944b54011fa0103fba"
+
+[published]
+source = "https://miplib.zib.de/instance_details_fastxgemm-n3r21s3t6.html"
+version = "v38"
+objective = "2147.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/fastxgemm-n3r21s3t6/6/fastxgemm-n3r21s3t6.sol.gz"

@@ -1,0 +1,14 @@
+name = "scpn2"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/scpn2.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_scpn2.html"
+version = "v38"
+objective = "485.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/scpn2/11/scpn2.sol.gz"

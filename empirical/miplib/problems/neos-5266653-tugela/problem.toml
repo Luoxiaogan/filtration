@@ -1,0 +1,15 @@
+name = "neos-5266653-tugela"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-5266653-tugela.mps.gz"
+sha256 = "f363a7804415c5bc60952b4a2c8ee73e47d41d21ab9122e6e4595cb521ef9ec7"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-5266653-tugela.html"
+version = "v38"
+objective = "65144.08930912699"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-5266653-tugela/10/neos-5266653-tugela.sol.gz"

@@ -1,0 +1,14 @@
+name = "neos-4531126-vouga"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-4531126-vouga.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-4531126-vouga.html"
+version = "v38"
+objective = "13216.63396836053"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-4531126-vouga/4/neos-4531126-vouga.sol.gz"

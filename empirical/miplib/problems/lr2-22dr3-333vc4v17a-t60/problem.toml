@@ -1,0 +1,14 @@
+name = "lr2-22dr3-333vc4v17a-t60"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/lr2-22dr3-333vc4v17a-t60.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_lr2-22dr3-333vc4v17a-t60.html"
+version = "v38"
+objective = "-27926.19794000842"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/lr2-22dr3-333vc4v17a-t60/2/lr2-22dr3-333vc4v17a-t60.sol.gz"

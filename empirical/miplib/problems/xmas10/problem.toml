@@ -1,0 +1,15 @@
+name = "xmas10"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/xmas10.mps.gz"
+sha256 = "145390d17984c22c426e82b45f63ede4e311f5f064a1e99c3222b9fee87ef414"
+
+[published]
+source = "https://miplib.zib.de/instance_details_xmas10.html"
+version = "v38"
+objective = "-497.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/xmas10/2/xmas10.sol.gz"

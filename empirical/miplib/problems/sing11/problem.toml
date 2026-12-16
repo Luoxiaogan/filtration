@@ -1,0 +1,15 @@
+name = "sing11"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/sing11.mps.gz"
+sha256 = "2683730e4835c03ce020c944ae73e4abeace1ffb4c7f0536326029f43b151d21"
+
+[published]
+source = "https://miplib.zib.de/instance_details_sing11.html"
+version = "v38"
+objective = "19108302.20044156"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/sing11/4/sing11.sol.gz"

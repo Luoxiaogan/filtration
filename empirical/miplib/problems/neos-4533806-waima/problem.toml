@@ -1,0 +1,14 @@
+name = "neos-4533806-waima"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-4533806-waima.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-4533806-waima.html"
+version = "v38"
+objective = "4870"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-4533806-waima/1/neos-4533806-waima.sol.gz"

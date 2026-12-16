@@ -1,0 +1,14 @@
+name = "gmut-76-50"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/gmut-76-50.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_gmut-76-50.html"
+version = "v38"
+objective = "-14171897.4814"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/gmut-76-50/4/gmut-76-50.sol.gz"

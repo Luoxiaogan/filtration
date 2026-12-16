@@ -1,0 +1,10 @@
+name = "neos-3603137-hoteo"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-3603137-hoteo.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-3603137-hoteo.html"
+version = "v38"
+compare = false

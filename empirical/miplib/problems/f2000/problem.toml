@@ -1,0 +1,15 @@
+name = "f2000"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/f2000.mps.gz"
+sha256 = "56125eedea2317d23df9715fa39ac86ef7e9bfd572893662dabfac83690567f4"
+
+[published]
+source = "https://miplib.zib.de/instance_details_f2000.html"
+version = "v38"
+objective = "1810.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/f2000/4/f2000.sol.gz"

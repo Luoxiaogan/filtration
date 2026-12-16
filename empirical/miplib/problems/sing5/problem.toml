@@ -1,0 +1,15 @@
+name = "sing5"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/sing5.mps.gz"
+sha256 = "6ec87f6e041f429f32bd3d2e90c8130feef3c1cb280024950b0b862790f8fb55"
+
+[published]
+source = "https://miplib.zib.de/instance_details_sing5.html"
+version = "v38"
+objective = "18778435.6074791"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/sing5/3/sing5.sol.gz"

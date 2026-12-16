@@ -1,0 +1,15 @@
+name = "supportcase41"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/supportcase41.mps.gz"
+sha256 = "114d12f6095afafcb507277dc6f6c8b21bea436e20c5a96eb91ac94cfc63299a"
+
+[published]
+source = "https://miplib.zib.de/instance_details_supportcase41.html"
+version = "v38"
+objective = "32.00076832127569"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/supportcase41/2/supportcase41.sol.gz"

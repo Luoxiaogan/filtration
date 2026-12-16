@@ -1,0 +1,14 @@
+name = "hgms30"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/hgms30.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_hgms30.html"
+version = "v38"
+objective = "-44338.74481265922"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/hgms30/4/hgms30.sol.gz"

@@ -1,0 +1,15 @@
+name = "tokyometro"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/tokyometro.mps.gz"
+sha256 = "18ac2912e6f03494a044463b17296d70d2cb97e094f3def29cba2faa764a17cc"
+
+[published]
+source = "https://miplib.zib.de/instance_details_tokyometro.html"
+version = "v38"
+objective = "8263.099999999999"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/tokyometro/4/tokyometro.sol.gz"

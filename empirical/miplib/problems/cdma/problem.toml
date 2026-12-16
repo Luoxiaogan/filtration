@@ -1,0 +1,14 @@
+name = "cdma"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/cdma.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_cdma.html"
+version = "v38"
+objective = "-2.48e+16"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/cdma/4/cdma.sol.gz"

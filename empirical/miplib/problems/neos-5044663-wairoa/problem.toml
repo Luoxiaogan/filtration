@@ -1,0 +1,14 @@
+name = "neos-5044663-wairoa"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-5044663-wairoa.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-5044663-wairoa.html"
+version = "v38"
+objective = "4654484.555290672"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-5044663-wairoa/3/neos-5044663-wairoa.sol.gz"

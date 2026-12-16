@@ -1,0 +1,15 @@
+name = "d20200"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/d20200.mps.gz"
+sha256 = "478820f6ccbbcea7c0b5337f6eab3645714d80beff78b6ceeccafd4dfe4f5637"
+
+[published]
+source = "https://miplib.zib.de/instance_details_d20200.html"
+version = "v38"
+objective = "12236.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/d20200/5/d20200.sol.gz"

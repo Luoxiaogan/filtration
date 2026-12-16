@@ -1,0 +1,14 @@
+name = "n3705"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/n3705.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_n3705.html"
+version = "v38"
+objective = "1168495.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/n3705/10/n3705.sol.gz"

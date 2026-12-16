@@ -1,0 +1,14 @@
+name = "uccase10"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/uccase10.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_uccase10.html"
+version = "v38"
+objective = "39133.57668760105"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/uccase10/3/uccase10.sol.gz"

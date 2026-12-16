@@ -1,0 +1,14 @@
+name = "siena1"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/siena1.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_siena1.html"
+version = "v38"
+objective = "10338684.9"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/siena1/7/siena1.sol.gz"

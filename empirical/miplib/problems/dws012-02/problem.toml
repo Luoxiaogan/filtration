@@ -1,0 +1,15 @@
+name = "dws012-02"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/dws012-02.mps.gz"
+sha256 = "aec69cb2fa916183f17b6537bac60c8b1bcd84169b5d93da812f2d4806c66d66"
+
+[published]
+source = "https://miplib.zib.de/instance_details_dws012-02.html"
+version = "v38"
+objective = "119443.3107243443"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/dws012-02/7/dws012-02.sol.gz"

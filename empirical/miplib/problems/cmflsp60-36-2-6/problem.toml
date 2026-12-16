@@ -1,0 +1,15 @@
+name = "cmflsp60-36-2-6"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/cmflsp60-36-2-6.mps.gz"
+sha256 = "ce7f3600260baaf5e8cea531d616e212723875003366014af17d8802d2909da4"
+
+[published]
+source = "https://miplib.zib.de/instance_details_cmflsp60-36-2-6.html"
+version = "v38"
+objective = "73891245.38458699"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/cmflsp60-36-2-6/3/cmflsp60-36-2-6.sol.gz"

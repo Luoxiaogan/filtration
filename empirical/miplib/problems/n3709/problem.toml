@@ -1,0 +1,15 @@
+name = "n3709"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/n3709.mps.gz"
+sha256 = "0adc9865761962b977233092178572a723cc73fd36ad7bc4b7c1c17162855005"
+
+[published]
+source = "https://miplib.zib.de/instance_details_n3709.html"
+version = "v38"
+objective = "1169152.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/n3709/9/n3709.sol.gz"

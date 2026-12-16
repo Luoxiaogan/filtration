@@ -1,0 +1,15 @@
+name = "nj3"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/nj3.mps.gz"
+sha256 = "0f5de48d991eff030b839ed624166c95d5f6e2271b8eb83d82e72abfa92369ab"
+
+[published]
+source = "https://miplib.zib.de/instance_details_nj3.html"
+version = "v38"
+objective = "370.3666467488"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/nj3/7/nj3.sol.gz"

@@ -1,0 +1,15 @@
+name = "set3-09"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/set3-09.mps.gz"
+sha256 = "e33898791dd888af8a025d438ec1fb7a7bb6c5f3aaf847ea5d234a2fed0bb631"
+
+[published]
+source = "https://miplib.zib.de/instance_details_set3-09.html"
+version = "v38"
+objective = "176497.15"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/set3-09/4/set3-09.sol.gz"

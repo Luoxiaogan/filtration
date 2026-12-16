@@ -1,0 +1,15 @@
+name = "ns1828997"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ns1828997.mps.gz"
+sha256 = "fd75a2046132b9a7cdac326b4fcaf2f953b5f59934ee80b3f120a6082cd1ca90"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ns1828997.html"
+version = "v38"
+objective = "7.99999999999967"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ns1828997/5/ns1828997.sol.gz"

@@ -1,0 +1,14 @@
+name = "gsvm2rl9"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/gsvm2rl9.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_gsvm2rl9.html"
+version = "v38"
+objective = "7438.181021170049"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/gsvm2rl9/1/gsvm2rl9.sol.gz"

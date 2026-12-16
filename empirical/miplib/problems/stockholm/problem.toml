@@ -1,0 +1,14 @@
+name = "stockholm"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/stockholm.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_stockholm.html"
+version = "v38"
+objective = "120.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/stockholm/6/stockholm.sol.gz"

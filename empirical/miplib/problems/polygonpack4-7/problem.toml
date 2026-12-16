@@ -1,0 +1,14 @@
+name = "polygonpack4-7"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/polygonpack4-7.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_polygonpack4-7.html"
+version = "v38"
+objective = "-51837758.96241999"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/polygonpack4-7/4/polygonpack4-7.sol.gz"

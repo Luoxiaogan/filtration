@@ -1,0 +1,14 @@
+name = "n3707"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/n3707.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_n3707.html"
+version = "v38"
+objective = "1148245.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/n3707/7/n3707.sol.gz"

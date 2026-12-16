@@ -1,0 +1,10 @@
+name = "datt256"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/datt256.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_datt256.html"
+version = "v38"
+compare = false

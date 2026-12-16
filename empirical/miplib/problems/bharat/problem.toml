@@ -1,0 +1,14 @@
+name = "bharat"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/bharat.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_bharat.html"
+version = "v38"
+objective = "3922741.676168655"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/bharat/8/bharat.sol.gz"

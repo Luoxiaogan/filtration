@@ -1,0 +1,15 @@
+name = "cdc7-4-3-2"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/cdc7-4-3-2.mps.gz"
+sha256 = "7cb233a7b3df00065ebe43aff1e991ff2884e5defa8cc951b0c568ab25a754f4"
+
+[published]
+source = "https://miplib.zib.de/instance_details_cdc7-4-3-2.html"
+version = "v38"
+objective = "-333.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/cdc7-4-3-2/11/cdc7-4-3-2.sol.gz"

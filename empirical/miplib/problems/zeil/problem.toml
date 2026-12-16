@@ -1,0 +1,14 @@
+name = "zeil"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/zeil.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_zeil.html"
+version = "v38"
+objective = "1053.4485"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/zeil/9/zeil.sol.gz"

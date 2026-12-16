@@ -1,0 +1,14 @@
+name = "scpk4"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/scpk4.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_scpk4.html"
+version = "v38"
+objective = "318.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/scpk4/7/scpk4.sol.gz"

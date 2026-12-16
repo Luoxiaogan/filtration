@@ -1,0 +1,14 @@
+name = "neos-4264598-oueme"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-4264598-oueme.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-4264598-oueme.html"
+version = "v38"
+objective = "5756860.80881009"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-4264598-oueme/4/neos-4264598-oueme.sol.gz"

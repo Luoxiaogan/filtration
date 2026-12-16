@@ -1,0 +1,10 @@
+name = "supportcase30"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/supportcase30.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_supportcase30.html"
+version = "v38"
+compare = false

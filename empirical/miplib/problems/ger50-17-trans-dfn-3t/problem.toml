@@ -1,0 +1,15 @@
+name = "ger50-17-trans-dfn-3t"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/ger50-17-trans-dfn-3t.mps.gz"
+sha256 = "fd05921bf1e954a9123a8d686f1610c00f03f700235910962220b1f3b8d20704"
+
+[published]
+source = "https://miplib.zib.de/instance_details_ger50-17-trans-dfn-3t.html"
+version = "v38"
+objective = "3968.4334"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/ger50-17-trans-dfn-3t/4/ger50-17-trans-dfn-3t.sol.gz"

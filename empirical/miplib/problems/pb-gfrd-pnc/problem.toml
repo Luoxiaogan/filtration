@@ -1,0 +1,15 @@
+name = "pb-gfrd-pnc"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/pb-gfrd-pnc.mps.gz"
+sha256 = "9cd2b554089095cebd17251ad14cabb5d27478afdd3efa832b7aa60a91b5df55"
+
+[published]
+source = "https://miplib.zib.de/instance_details_pb-gfrd-pnc.html"
+version = "v38"
+objective = "8696.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/pb-gfrd-pnc/6/pb-gfrd-pnc.sol.gz"

@@ -1,0 +1,14 @@
+name = "neos-848198"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-848198.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-848198.html"
+version = "v38"
+objective = "51659.0"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-848198/6/neos-848198.sol.gz"

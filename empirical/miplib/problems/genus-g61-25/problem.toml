@@ -1,0 +1,14 @@
+name = "genus-g61-25"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/genus-g61-25.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_genus-g61-25.html"
+version = "v38"
+objective = "-40.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/genus-g61-25/3/genus-g61-25.sol.gz"

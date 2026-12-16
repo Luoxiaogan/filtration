@@ -1,0 +1,14 @@
+name = "dlr1"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/dlr1.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_dlr1.html"
+version = "v38"
+objective = "2708064.1369803"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/dlr1/3/dlr1.sol.gz"

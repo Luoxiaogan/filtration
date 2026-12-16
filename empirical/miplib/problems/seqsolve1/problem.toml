@@ -1,0 +1,14 @@
+name = "seqsolve1"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/seqsolve1.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_seqsolve1.html"
+version = "v38"
+objective = "4277.0"
+compare = true
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/seqsolve1/2/seqsolve1.sol.gz"

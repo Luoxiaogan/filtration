@@ -1,0 +1,14 @@
+name = "neos-5041822-cockle"
+sense = "minimize"
+
+[instance]
+url = "https://miplib.zib.de/WebData/instances/neos-5041822-cockle.mps.gz"
+
+[published]
+source = "https://miplib.zib.de/instance_details_neos-5041822-cockle.html"
+version = "v38"
+objective = "5724245.704462583"
+compare = false
+
+[reference_solution]
+url = "https://miplib.zib.de/downloads/solutions/neos-5041822-cockle/4/neos-5041822-cockle.sol.gz"
