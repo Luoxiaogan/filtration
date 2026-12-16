@@ -20,7 +20,7 @@ For local Docker, install Python 3 and Docker, start the engine and run one of t
 ./theory/run.sh --local problems/impartial-selection
 ```
 
-Both commands build an image and open a networked shell without extra local time or CPU limits. Files under `/work` persist in the collection’s `work/<problem-id>/` directory. The first build downloads dependencies. A Lean draft may need revision before it builds.
+Both commands build an image and open a networked shell. Local Lean sessions default to 2 CPUs and 5 GiB of memory. Set an optional time limit with `--timeout 2h` and keep a stopped container with `--keep`. Files under `/work` persist in the collection’s `work/<problem-id>/` directory. The first build downloads dependencies. A Lean draft may need revision before it builds.
 
 ## Use a remote CPU sandbox
 

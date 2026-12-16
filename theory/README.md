@@ -26,11 +26,13 @@ Only entries with a Lean draft have a sandbox entry point. See [Theory candidate
 From `theory/`, choose one command. See the [setup instructions](../README.md) for dependencies and Modal costs.
 
 ```sh
-./run.sh --local problems/impartial-selection
+./run.sh --local problems/impartial-selection --cpu 2 --memory 5GiB --timeout 2h --keep
 ./run.sh --modal problems/impartial-selection --timeout 24h
 ```
 
-The build checks the selected statement. The shell opens in `/app`, with `README.md`, `Statement.lean` and `verify.sh`. Save your proof under `/work`. Locally this maps to `theory/work/impartial-selection/`. On Modal it maps to the volume `filtration-impartial-selection`.
+The build checks the selected statement and reuses the Mathlib cache across problems. The research shell opens in `/app`. Give the agent [the research instructions](INSTRUCTIONS.md) together with the question and available budget. The image includes Lean, Python, uv, ripgrep, wget and PDF text extraction tools. Save your proof under `/work`. Locally this maps to `theory/work/impartial-selection/`. On Modal it maps to the volume `filtration-impartial-selection`.
+
+Local Lean containers default to 2 CPUs and 5 GiB of memory with no time limit. The optional local timeout starts after the build. `--keep` prints the container name and preserves its filesystem on exit. Use `docker start -ai NAME` to reopen the research shell. Without `--keep`, only the mounted work directory persists. These runtime limits do not constrain Docker builds.
 
 ## Check a proof or disproof
 
@@ -49,6 +51,14 @@ For a disproof, use `theorem solution : ¬ Conjecture := by` instead. In the san
 ./verify.sh /work/Proof.lean
 ```
 
-The script builds the statement, compiles your file in a fresh temporary directory and checks the theorem in a second Lean process. It prints compiler diagnostics and exits with a nonzero status on failure. It requires the declared type above and allows only `propext`, `Classical.choice` and `Quot.sound` in the theorem's axiom dependencies. A proof that relies on `sorry` fails this check.
+For an independent check, exit the research shell and run this from the host's `theory/` directory.
+
+```sh
+./run.sh --local problems/impartial-selection --check work/impartial-selection/Proof.lean --timeout 10m
+```
+
+This command builds the `verification` target from the original statement. It starts a fresh container with no network, a read-only root filesystem and temporary scratch space. Only the single Lean source file enters through standard input. Changes to the research container and additional packages installed there are excluded.
+
+Both checks use the statement precompiled into the image. The script compiles your file in a fresh temporary directory and checks the theorem in a second Lean process. It prints compiler diagnostics and exits with a nonzero status on failure. It requires the declared type above and allows only `propext`, `Classical.choice` and `Quot.sound` in the theorem's axiom dependencies. A proof that relies on `sorry` fails this check.
 
 This is a research check for your own files. Lean code can execute commands in your session. Independent review of the statement and a clean verification environment are necessary before accepting an external submission.

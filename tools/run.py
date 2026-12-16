@@ -1,11 +1,13 @@
 """Start a research shell locally or on Modal."""
 import argparse
+from contextlib import ExitStack
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
 import shutil
 import subprocess
 import sys
+import uuid
 
 
 def quantity(text, units):
@@ -16,21 +18,59 @@ def quantity(text, units):
     return int(text)
 
 
-def local(name, dockerfile, candidate, context, work):
+def local(name, dockerfile, options, context, work, theory):
     if not shutil.which("docker"):
         sys.exit("Install Docker and start its engine before using --local.")
+    candidate = options.check
+    if candidate and (not candidate.is_file() or candidate.is_symlink()):
+        sys.exit("--check expects one regular solution file.")
+
+    build = ["docker", "build", "-f", str(dockerfile)]
     if candidate:
-        if not candidate.is_file():
-            sys.exit("--check requires an existing solution in a supported empirical problem.")
         name += "-check"
-        dockerfile = context / "tests/Dockerfile"
-        dest = "/answer.sol.gz" if candidate.suffix == ".gz" else "/answer.sol"
-        args = ["--network=none", "--read-only", "-v", f"{candidate.resolve()}:{dest}:ro", name, dest]
-    else:
-        work.mkdir(parents=True, exist_ok=True)
-        args = ["-it", "-v", f"{work.resolve()}:/work", name, "bash"]
-    subprocess.run(["docker", "build", "-t", name, "-f", dockerfile, str(context)], check=True)
-    return subprocess.call(["docker", "run", "--rm", *args])
+        if theory:
+            build += ["--target", "verification"]
+        else:
+            build = ["docker", "build", "-f", str(context / "tests/Dockerfile")]
+    subprocess.run([*build, "-t", name, str(context)], check=True)
+
+    # A unique name lets us stop this session on timeout without affecting others.
+    instance = f"{name}-{uuid.uuid4().hex[:10]}"
+    args = ["docker", "run", "--name", instance]
+    if not options.keep:
+        args.append("--rm")
+    cpu = options.cpu or (2 if theory else None)
+    memory = options.memory or (5120 if theory else None)
+    if cpu:
+        args += ["--cpus", str(cpu)]
+    if memory:
+        args += ["--memory", f"{memory}m", "--memory-swap", f"{memory}m"]
+    with ExitStack() as stack:
+        source = None
+        if candidate:
+            args += ["--network=none", "--read-only"]
+            if theory:
+                # No workspace, prior .olean files, host credentials or Docker socket.
+                source = stack.enter_context(candidate.open("rb"))
+                args += ["--cap-drop=ALL", "--security-opt=no-new-privileges",
+                         "--tmpfs", "/tmp:rw,nosuid,nodev,size=512m", "-i", name]
+            else:
+                dest = "/answer.sol.gz" if candidate.suffix == ".gz" else "/answer.sol"
+                args += ["-v", f"{candidate.resolve()}:{dest}:ro", name, dest]
+        else:
+            work.mkdir(parents=True, exist_ok=True)
+            flags = "-it" if sys.stdin.isatty() and sys.stdout.isatty() else "-i"
+            args += [flags, "-v", f"{work.resolve()}:/work", name, "bash"]
+        if options.keep:
+            print("Keeping container", instance, flush=True)
+        try:
+            return subprocess.run(args, stdin=source, timeout=options.timeout).returncode
+        except (subprocess.TimeoutExpired, KeyboardInterrupt) as error:
+            subprocess.run(["docker", "stop", "-t", "5", instance], check=False)
+            if isinstance(error, KeyboardInterrupt):
+                return 130
+            print(f"Session reached {options.timeout}s.", file=sys.stderr)
+            return 124
 
 
 def remote(name, dockerfile, options, context):
@@ -67,7 +107,7 @@ def remote(name, dockerfile, options, context):
 
 def launch(name, recipe, opts, context, work):
     if opts.local:
-        return local(name, context / recipe, opts.check, context, work)
+        return local(name, context / recipe, opts, context, work, recipe == "Dockerfile")
     return remote(name, recipe, opts, context)
 
 
@@ -77,7 +117,7 @@ def session(problem, theory, opts):
         context = Path(staging)
         if theory:
             recipe = "Dockerfile"
-            files = ("Dockerfile", "lakefile.toml", "lean-toolchain", "verify.sh")
+            files = ("Dockerfile", "lakefile.toml", "lean-toolchain", "verify.sh", "INSTRUCTIONS.md")
             definition = "Statement.lean"
         else:
             recipe = "environment/Dockerfile"
@@ -103,13 +143,13 @@ if __name__ == "__main__":
     parser.add_argument("--timeout", type=lambda s: quantity(s, {"h": 3600, "m": 60, "s": 1}))
     theory = Path("problems").is_dir() and Path("lean-toolchain").is_file()
     parser.add_argument("problem", type=Path, help="directory under problems/")
-    if theory:
-        parser.set_defaults(check=None)
-    else:
-        parser.add_argument("--check", type=Path, help="check a local solution offline after building the verifier")
+    parser.add_argument("--check", type=Path, help="check a local solution or Lean proof in a clean, offline container")
+    parser.add_argument("--keep", action="store_true", help="keep the local container after exit")
     opts = parser.parse_args()
-    if opts.local and any(v is not None for v in (opts.cpu, opts.memory, opts.timeout)):
-        parser.error("resource flags apply to --modal only")
+    if any(v is not None and v <= 0 for v in (opts.cpu, opts.memory, opts.timeout)):
+        parser.error("CPU, memory and timeout must be positive")
+    if opts.modal and opts.keep:
+        parser.error("--keep requires --local")
     if opts.modal and opts.check:
         parser.error("--check requires --local")
     problem = opts.problem

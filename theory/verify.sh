@@ -1,18 +1,21 @@
 #!/bin/bash
-# Run inside the research image, from the Lake project.
+# The clean image reads only the candidate source from stdin.
 set -euo pipefail
-if [[ $# != 1 || ! -f "$1" ]]; then
+if [[ $# != 1 || ( "$1" != - && ! -f "$1" ) ]]; then
     echo "Usage: ./verify.sh /work/Proof.lean" >&2
     exit 2
 fi
 tmp=$(mktemp -d)
 trap 'rm -rf -- "$tmp"' EXIT
-cp -- "$1" "$tmp/Proof.lean"
+if [[ "$1" == - ]]; then
+    cat > "$tmp/Proof.lean"
+else
+    cp -- "$1" "$tmp/Proof.lean"
+fi
 cd "$(dirname "$0")"
 
-echo "Building Statement"
-lake build Statement
-echo "Compiling $1 as Proof.lean"
+# Statement.olean is built into both images. The verifier filesystem is read-only.
+echo "Compiling Proof.lean"
 lake env lean -R "$tmp" -o "$tmp/Proof.olean" "$tmp/Proof.lean"
 
 # Check the imported declaration in a fresh Lean process. Resolve the names
