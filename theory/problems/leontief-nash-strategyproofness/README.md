@@ -1,6 +1,6 @@
 # Does individual strategyproofness characterize Nash budget aggregation?
 
-> [Lean draft](Statement.lean) · AI-generated, uncompiled and awaiting mathematical review.
+> [Lean draft](Statement.lean) · AI-generated. Compiled with Lean 4.36.0. Awaiting mathematical review.
 
 Suppose $n$ agents divide a unit budget among $m$ alternatives. Each agent reports an ideal allocation $p_i$ in the probability simplex $\Delta^m$. Under Leontief preferences, the utility of an allocation $q$ is
 

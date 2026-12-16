@@ -1,6 +1,6 @@
 # Approximate Nash equilibria in stochastic games with Borel payoffs
 
-> [Lean draft](Statement.lean) · AI-generated, uncompiled and awaiting mathematical review.
+> [Lean draft](Statement.lean) · AI-generated. Compiled with Lean 4.36.0. Awaiting mathematical review.
 
 Does every multiplayer stochastic game with bounded Borel payoffs admit an $\varepsilon$-Nash equilibrium for every $\varepsilon>0$?
 

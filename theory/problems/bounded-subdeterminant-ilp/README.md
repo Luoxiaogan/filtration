@@ -1,6 +1,6 @@
 # Integer programming with bounded full-size subdeterminants
 
-> [Lean draft](Statement.lean) · AI-generated, uncompiled and awaiting mathematical review.
+> [Lean draft](Statement.lean) · AI-generated. Compiled with Lean 4.36.0. Awaiting mathematical review.
 
 For each fixed positive integer $\Delta$, is there a polynomial-time algorithm for integer linear optimization with a $\Delta$-modular constraint matrix?
 

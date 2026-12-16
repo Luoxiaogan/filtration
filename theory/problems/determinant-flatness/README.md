@@ -1,6 +1,6 @@
 # Lattice width and maximal minors
 
-> [Lean draft](Statement.lean) · AI-generated, uncompiled and awaiting mathematical review.
+> [Lean draft](Statement.lean) · AI-generated. Compiled with Lean 4.36.0. Awaiting mathematical review.
 
 Can the largest absolute full-rank minor of an integer constraint matrix control the lattice width of a lattice-free polytope independently of dimension?
 

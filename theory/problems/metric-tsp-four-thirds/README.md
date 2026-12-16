@@ -1,6 +1,6 @@
 # The 4/3 conjecture for metric TSP
 
-> [Lean draft](Statement.lean) · AI-generated, uncompiled and awaiting mathematical review.
+> [Lean draft](Statement.lean) · AI-generated. Compiled with Lean 4.36.0. Awaiting mathematical review.
 
 How large can the gap between a shortest Hamiltonian tour and the subtour elimination relaxation be?
 

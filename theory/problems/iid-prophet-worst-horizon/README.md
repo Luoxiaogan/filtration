@@ -1,6 +1,6 @@
 # Is the infinite horizon worst for IID multi-unit prophet inequalities?
 
-> [Lean draft](Statement.lean) · AI-generated, uncompiled and awaiting mathematical review.
+> [Lean draft](Statement.lean) · AI-generated. Compiled with Lean 4.36.0. Awaiting mathematical review.
 
 An online decision maker observes $n$ independent rewards drawn from a known common distribution $F$ on $[0,\infty)$. Each reward must be accepted or rejected immediately, with at most $k$ acceptances altogether. A prophet sees the entire sequence before choosing.
 

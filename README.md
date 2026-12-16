@@ -20,7 +20,7 @@ For local Docker, install Python 3 and Docker, start the engine and run one of t
 ./theory/run.sh --local problems/impartial-selection
 ```
 
-Both commands build an image and open a networked shell. Local Lean sessions default to 2 CPUs and 5 GiB of memory. Set an optional time limit with `--timeout 2h` and keep a stopped container with `--keep`. Files under `/work` persist in the collection’s `work/<problem-id>/` directory. The first build downloads dependencies. A Lean draft may need revision before it builds.
+Both commands build an image and open a networked shell. Local Lean sessions default to 2 CPUs and 5 GiB of memory. Set an optional time limit with `--timeout 2h` and keep a stopped container with `--keep`. Files under `/work` persist in the collection’s `work/<problem-id>/` directory. The first build downloads dependencies.
 
 ## Use a remote CPU sandbox
 
@@ -34,6 +34,6 @@ The default request is 8 physical cores and 32 GiB of RAM with a 24-hour session
 
 ## About the collection
 
-The research notes and formal statements are AI-assisted drafts. Published values, solution claims and open status require independent review. The [candidates directory](candidates/) holds records outside the selected collections, including unverified solution reports. We have not run solvers, replayed certificates or compiled the Lean drafts for this release.
+The research notes and formal statements are AI-assisted drafts. Published values, solution claims and open status require independent review. The [candidates directory](candidates/) holds records outside the selected collections, including unverified solution reports. We compiled all 10 Lean statements with Lean 4.36.0. This checks that Lean accepts the definitions and leaves the conjectures open for proof or disproof. We have not run the empirical solvers or replayed their certificates for this release.
 
 We thank the [MIPLIB](https://miplib.zib.de/) contributors, [LLM4MIP](https://llm4mip.github.io/) authors Yicheng Huang, Wenzhi Gao, Dongdong Ge, Madeleine Udell and Yinyu Ye, and [Open Problems in Operations Research](https://ai-in-math-or.github.io/open-problems-in-or/) authors Eric Fithian, Rad Niazadeh and Pranav Nuti. Each entry links to its sources.

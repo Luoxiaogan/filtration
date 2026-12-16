@@ -1,6 +1,6 @@
 # Decidability of membership under linear dynamics
 
-> [Lean draft](Statement.lean) · AI-generated, uncompiled and awaiting mathematical review.
+> [Lean draft](Statement.lean) · AI-generated. Compiled with Lean 4.36.0. Awaiting mathematical review.
 
 Given a rational matrix $G\in\mathbb Q^{n\times n}$, a rational polyhedron
 $P=\{x\in\mathbb R^n:Ax\le b\}$ and a rational initial point $z\in\mathbb Q^n$, consider the trajectory $x_0=z$, $x_{k+1}=Gx_k$.

@@ -1,6 +1,6 @@
 # The untruncated hyperbola law for stable matchings
 
-> [Lean draft](Statement.lean) · AI-generated, uncompiled and awaiting mathematical review.
+> [Lean draft](Statement.lean) · AI-generated. Compiled with Lean 4.36.0. Awaiting mathematical review.
 
 In a random matching market, does the total latent value on one side determine the total on the other, simultaneously for every stable matching?
 

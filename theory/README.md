@@ -1,6 +1,6 @@
 # Theory
 
-We selected 12 questions in operations research. Each entry links to the paper and available progress reports. The 10 Lean drafts are AI-assisted, uncompiled and awaiting mathematical review. Check the hypotheses against the source before attempting a proof. The other two questions have natural-language statements only.
+We selected 12 questions in operations research. Each entry links to the paper and available progress reports. All 10 AI-assisted statements compile with Lean 4.36.0. Mathematical review is still pending. Check the hypotheses against the source before attempting a proof. The other two questions have natural-language statements only.
 
 Source numbers follow [Open Problems in Operations Research](https://ai-in-math-or.github.io/open-problems-in-or/) by Eric Fithian, Rad Niazadeh and Pranav Nuti. MOR denotes *Mathematics of Operations Research* and EC denotes *Economics and Computation*. Filtration added the metric TSP conjecture.
 
